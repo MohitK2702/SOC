@@ -28,6 +28,10 @@
 | **cmd.exe**           | Command interpreter       | explorer.exe, services.exe          | Many utilities                          | `C:\Windows\System32`                        | User                                 | Office → CMD                     | Command execution                      | Review parent, command line, children              |
 | **wscript.exe**       | Windows Script Host       | explorer.exe                        | Script files                            | `C:\Windows\System32`                        | User                                 | VBScript execution               | Script abuse                           | Check executed script and parent                   |
 | **cscript.exe**       | Console Script Host       | cmd.exe                             | Script files                            | `C:\Windows\System32`                        | User                                 | Automated scripts                | Script abuse                           | Review script content and arguments                |
+
+
+
+
 System
    ↓
 smss.exe
