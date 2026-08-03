@@ -32,25 +32,6 @@
 
 
 
-System
-   ↓
-smss.exe
-   ├── csrss.exe
-   ├── wininit.exe
-   │      ├── services.exe
-   │      │      └── svchost.exe
-   │      ├── lsass.exe
-   │      └── lsm.exe
-   └── winlogon.exe
-          └── userinit.exe
-                 └── explorer.exe
-                        ├── cmd.exe
-                        ├── powershell.exe
-                        ├── browsers
-                        ├── Office applications
-                        └── user applications
-
-
 We'll follow the same template for every process, covering:
 
 1. Overview
