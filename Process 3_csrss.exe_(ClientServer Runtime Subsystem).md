@@ -382,3 +382,8 @@ Remember:
 3. Why is `csrss.exe` considered a critical process?
 4. What would make you suspect a fake `csrss.exe`?
 5. How would you investigate an alert involving `csrss.exe`?
+
+
+Small correction to keep in mind
+
+Earlier I simplified the process tree by saying csrss.exe normally has no child processes. In practice, csrss.exe can have legitimate child processes in some Windows versions and scenarios, but interactive user applications (like Office, browsers, PowerShell, or cmd.exe) should not normally be direct children of csrss.exe. When investigating, focus on whether the observed child process makes sense for the system's normal startup and session management rather than assuming it should never have any children. This nuance is useful in real SOC investigations and avoids false positives.
